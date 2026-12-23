@@ -1,0 +1,481 @@
+
+/* پس زمینه اصلی سایت */
+body {
+    background: linear-gradient(135deg, #6a91e7, #012654, #eceeef);
+    color: rgb(236, 241, 243);
+    font-family: Tahoma, sans-serif;
+    margin: 0;
+    padding: 20px;
+    direction: rtl;
+}
+/* نت های موسیقی متحرک */
+
+.floating-notes span {
+    position: fixed;
+    bottom: -50px;
+    color: #081d41;
+    font-size: 40px;
+    opacity: 0;
+    pointer-events: none;
+    animation: musicFloat 8s linear infinite;
+}
+
+/* جای نت ها */
+
+.floating-notes span:nth-child(1) {
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.floating-notes span:nth-child(2) {
+    left: 25%;
+    animation-delay: 2s;
+}
+
+.floating-notes span:nth-child(3) {
+    left: 45%;
+    animation-delay: 4s;
+}
+
+.floating-notes span:nth-child(4) {
+    left: 65%;
+    animation-delay: 1s;
+}
+
+.floating-notes span:nth-child(5) {
+    left: 80%;
+    animation-delay: 3s;
+}
+
+.floating-notes span:nth-child(6) {
+    left: 90%;
+    animation-delay: 5s;
+}
+
+/* حرکت نت ها */
+
+@keyframes musicFloat {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    50% {
+        transform: translateY(-400px) translateX(30px) rotate(25deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-850px) translateX(-30px) rotate(-25deg);
+        opacity: 0;
+    }
+   
+}
+/* عنوان و نت بزرگ موسیقی */
+
+.welcome-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin: 40px auto;
+}
+
+.welcome-title h1 {
+    margin: 0;
+    color: white;
+}
+
+/* نت موسیقی بزرگ و متحرک */
+
+.welcome-note {
+    display: inline-block;
+    font-size: 85px;
+    color: #dedfe3;
+    text-shadow:
+        0 0 10px #121d63,
+        0 0 25px #497ba9,
+        0 0 45px #15137b;
+
+    animation: noteBounce 4s ease-in-out infinite;
+}
+
+/* حرکت آرام بالا و پایین */
+
+@keyframes noteBounce {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+.music-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    margin: 40px auto;
+}
+
+.big-note {
+    font-size: 110px;
+    color: white;
+    text-shadow:
+        0 0 10px white,
+        0 0 25px white,
+        0 0 45px #bdeaff;
+
+    animation: noteBounce 5s ease-in-out infinite;
+}
+
+.guitar-icon {
+    width: 110px;
+    height: 130px;
+    filter:
+        drop-shadow(0 0 8px white)
+        drop-shadow(0 0 20px #bdeaff);
+
+    animation: noteBounce 5s ease-in-out infinite;
+}
+
+@keyframes noteBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-18px);
+    }
+}
+
+/* نوار بالای سایت */
+nav {
+    background: rgba(15, 75, 150, 0.35);
+    border: 1px solid #269cff;
+    border-radius: 40px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 1100px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0, 170, 255, 0.3);
+}
+
+/* عنوان ها */
+h1, h2, h3 {
+    color: #ffffff;
+    text-shadow: 0 0 12px #00aaff;
+}
+
+/* کارت های موسیقی */
+.music-card {
+    width: 320px;
+    height: 340px;
+    box-sizing: border-box;
+    margin: 20px;
+    padding: 25px;
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* افکت حرکت موس روی کارت */
+.music-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px #00aaff;
+}
+
+/* دکمه های سایت */
+button {
+    background: linear-gradient(90deg, #12307b, #072442);
+    color: white;
+    border: 1px solid #66d9ff;
+    border-radius: 30px;
+    padding: 12px 25px;
+    cursor: pointer;
+    box-shadow: 0 0 15px #5c85a7;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ffffff;
+    color: #0066cc;
+    box-shadow: 0 0 25px #00c8ff;
+}
+/* طراحی لینک های منو */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    margin: 0 15px;
+    transition: 0.3s;
+}
+
+/* وقتی موس روی لینک می رود */
+nav a:hover {
+    color: #00eaff;
+    text-shadow: 0 0 12px #00d9ff;
+}
+h1 {
+    color: white;
+    font-size: 42px;
+    text-align: center;
+    text-shadow: 0 0 15px #00aaff;
+    margin-top: 70px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #ffffff;
+    text-align: center;
+    font-size: 32px;
+    text-shadow: 0 0 12px #00aaff;
+}
+.music-card {
+    background: rgba(15, 75, 145, 0.35);
+    border: 1px solid rgba(0, 210, 255, 0.7);
+    border-radius: 22px;
+    padding: 30px;
+    margin: 15px;
+    box-shadow: 0 0 18px rgba(0, 180, 255, 0.25);
+    backdrop-filter: blur(12px);
+    transition: 0.4s;
+}
+
+.music-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px #00bfff;
+    border-color: #ffffff;
+}
+.lesson {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 40px;
+    text-align: center;
+
+    background: rgba(5, 35, 90, 0.65);
+
+    border: 1px solid #00bfff;
+    border-radius: 25px;
+
+    box-shadow: 0 0 25px rgba(0, 170, 255, 0.4);
+
+    backdrop-filter: blur(12px);
+}
+/* کادر فرم تماس */
+form {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 35px;
+
+    background: rgba(10, 55, 120, 0.45);
+
+    border: 1px solid #00bfff;
+    border-radius: 25px;
+
+    box-shadow: 0 0 25px rgba(0, 170, 255, 0.3);
+
+    backdrop-filter: blur(12px);
+    text-align: right;
+}
+/* طراحی صفحه تماس با ما */
+
+.contact-page {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+/* عنوان اصلی */
+
+.contact-page h1 {
+    font-size: 40px;
+    color: white;
+    text-shadow: 0 0 15px #00aaff;
+    margin-bottom: 20px;
+}
+
+/* متن زیر عنوان */
+
+.contact-text {
+    font-size: 18px;
+    color: #dceeff;
+    margin-bottom: 40px;
+}
+
+/* کادر فرم تماس */
+
+.contact-box {
+    max-width: 550px;
+    margin: auto;
+    padding: 35px;
+    background: rgba(5, 35, 90, 0.65);
+    border: 1px solid #00bfff;
+    border-radius: 25px;
+    box-shadow: 0 0 25px rgba(0, 170, 255, 0.4);
+    backdrop-filter: blur(12px);
+}
+
+/* عنوان فرم */
+
+.contact-box h2 {
+    color: white;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+/* نوشته های فرم */
+
+.contact-box label {
+    display: block;
+    text-align: right;
+    color: white;
+    margin: 15px 0 8px;
+}
+
+/* کادر ورود اطلاعات */
+
+.contact-box input,
+.contact-box textarea {
+    width: 100%;
+    padding: 13px;
+    box-sizing: border-box;
+    border: 1px solid #00bfff;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.95);
+    font-family: Tahoma;
+    font-size: 15px;
+}
+
+/* کادر پیام */
+
+.contact-box textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/* دکمه ثبت */
+
+.contact-box button {
+    margin-top: 25px;
+    padding: 13px 35px;
+    background: linear-gradient(90deg, #00aaff, #0878e8);
+    color: white;
+    border: 1px solid #66d9ff;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.back-home {
+    display: inline-block;
+    color: #ffffff !important;
+    background: rgba(0, 170, 255, 0.2);
+    text-decoration: none !important;
+    font-size: 19px;
+    font-weight: bold;
+    padding: 16px 30px;
+    border: 1px solid #00d9ff;
+    border-radius: 40px;
+    box-shadow: 0 0 18px #00aaff;
+    transition: 0.3s;
+}
+
+.back-home:hover {
+    color: white !important;
+    background: #0878e8;
+    box-shadow: 0 0 30px #00d9ff;
+}
+.back-home:visited {
+    color: white !important;
+}
+/* طراحی صفحه درباره ما */
+
+.about-box {
+    max-width: 850px;
+    margin: 100px auto;
+    padding: 45px;
+
+    text-align: center;
+
+    background: rgba(5, 35, 90, 0.65);
+
+    border: 1px solid #00cfff;
+    border-radius: 30px;
+
+    box-shadow: 0 0 30px rgba(0, 170, 255, 0.4);
+
+    backdrop-filter: blur(12px);
+}
+
+.about-box h1 {
+    color: white;
+    font-size: 38px;
+    text-shadow: 0 0 15px #00aaff;
+    margin-bottom: 35px;
+}
+
+.about-box p {
+    color: white;
+    font-size: 19px;
+    line-height: 2.5;
+    text-align: center;
+}
+
+.about-box .back-home {
+    display: inline-block;
+    margin-top: 30px;
+    color: white !important;
+    background: linear-gradient(90deg, #00aaff, #0878e8);
+    padding: 15px 30px;
+    border-radius: 40px;
+    text-decoration: none !important;
+    border: 1px solid #66d9ff;
+    box-shadow: 0 0 20px #00aaff;
+    transition: 0.3s;
+}
+
+.about-box .back-home:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 30px #00d9ff;
+}
+nav {
+    background: rgba(15, 75, 150, 0.35);
+    border: 1px solid #269cff;
+    border-radius: 40px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 1100px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+}
+html {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #6a91e7, #012654, #eceeef);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+.intro-section {
+    text-align: center;
+    margin: 35px auto;
+}
